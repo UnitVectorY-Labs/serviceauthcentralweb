@@ -13,8 +13,11 @@ Web based management interface for ServiceCloudAuth
 - [serviceauthcentral-gcp-tofu](https://github.com/UnitVectorY-Labs/serviceauthcentral-gcp-tofu) - OpenTofu module for deploying a fully working ServiceAuthCentral deployment in GCP
 
 ## Project setup
+
+Use Node.js 22.18+ (22.x) or 24.11+; Babel 8 requires these versions.
+
 ```
-npm install
+npm ci
 ```
 
 ### Compiles and hot-reloads for development
