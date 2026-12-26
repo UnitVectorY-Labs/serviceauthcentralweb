@@ -24,7 +24,7 @@
     "vuex": "^4.1.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.9",
     "@babel/eslint-parser": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
