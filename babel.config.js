@@ -4,6 +4,6 @@ module.exports = {
     ['@babel/preset-env', { modules: false }],
   ],
   plugins: [
-    ['babel-plugin-polyfill-corejs3', { method: 'usage-global', version: '3.51' }],
+    ['babel-plugin-polyfill-corejs3', { method: 'usage-global', version: '3.52' }],
   ],
 }
